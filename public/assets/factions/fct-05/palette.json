@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "FCT-05-PALETTE",
+  "factionId": "FCT-05",
+  "status": "candidate",
+  "colorSpace": "sRGB",
+  "colors": {
+    "primary": "#773ED2",
+    "secondary": "#FF695C",
+    "accent": "#24232D"
+  },
+  "rgbMaskMapping": {
+    "R": "primary",
+    "G": "secondary",
+    "B": "accent"
+  },
+  "motif": "Étoile d'impact asymétrique",
+  "number": "05",
+  "motifApplication": "Proposition visuelle : emblème vectoriel en badge UI ; décalcomanie sur carrosserie non positionnée."
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "FCT-04-PALETTE",
+  "factionId": "FCT-04",
+  "status": "candidate",
+  "colorSpace": "sRGB",
+  "colors": {
+    "primary": "#F34D47",
+    "secondary": "#4B203D",
+    "accent": "#D6E3EB"
+  },
+  "rgbMaskMapping": {
+    "R": "primary",
+    "G": "secondary",
+    "B": "accent"
+  },
+  "motif": "Trois lames de vitesse",
+  "number": "04",
+  "motifApplication": "Proposition visuelle : emblème vectoriel en badge UI ; décalcomanie sur carrosserie non positionnée."
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "FCT-06-PALETTE",
+  "factionId": "FCT-06",
+  "status": "candidate",
+  "colorSpace": "sRGB",
+  "colors": {
+    "primary": "#C36637",
+    "secondary": "#EAD3AC",
+    "accent": "#354D38"
+  },
+  "rgbMaskMapping": {
+    "R": "primary",
+    "G": "secondary",
+    "B": "accent"
+  },
+  "motif": "Pont de pièces emboîtées",
+  "number": "06",
+  "motifApplication": "Proposition visuelle : emblème vectoriel en badge UI ; décalcomanie sur carrosserie non positionnée."
+}

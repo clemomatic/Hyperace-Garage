@@ -1,0 +1,44 @@
+{
+  "id": "VEH-03",
+  "name": "Voiture",
+  "status": "candidate",
+  "comparisonReference": "REF-STANDARD",
+  "exports": [
+    {
+      "pxPerU": 64,
+      "canvasPx": [
+        224,
+        416
+      ],
+      "alphaBoundsPx": [
+        22,
+        16,
+        207,
+        392
+      ],
+      "maskPixelCounts": [
+        16183,
+        6450,
+        3773
+      ]
+    },
+    {
+      "pxPerU": 32,
+      "canvasPx": [
+        112,
+        208
+      ],
+      "alphaBoundsPx": [
+        9,
+        8,
+        103,
+        197
+      ],
+      "maskPixelCounts": [
+        4203,
+        1712,
+        966
+      ]
+    }
+  ]
+}

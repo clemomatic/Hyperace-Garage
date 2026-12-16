@@ -1,0 +1,44 @@
+{
+  "id": "VEH-05",
+  "name": "Moto",
+  "status": "candidate",
+  "comparisonReference": "REF-MOTO",
+  "exports": [
+    {
+      "pxPerU": 64,
+      "canvasPx": [
+        160,
+        224
+      ],
+      "alphaBoundsPx": [
+        41,
+        16,
+        128,
+        207
+      ],
+      "maskPixelCounts": [
+        2979,
+        1149,
+        616
+      ]
+    },
+    {
+      "pxPerU": 32,
+      "canvasPx": [
+        80,
+        112
+      ],
+      "alphaBoundsPx": [
+        19,
+        8,
+        64,
+        103
+      ],
+      "maskPixelCounts": [
+        804,
+        319,
+        197
+      ]
+    }
+  ]
+}

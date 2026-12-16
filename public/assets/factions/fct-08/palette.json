@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "FCT-08-PALETTE",
+  "factionId": "FCT-08",
+  "status": "candidate",
+  "colorSpace": "sRGB",
+  "colors": {
+    "primary": "#91A3B5",
+    "secondary": "#152437",
+    "accent": "#F4AA35"
+  },
+  "rgbMaskMapping": {
+    "R": "primary",
+    "G": "secondary",
+    "B": "accent"
+  },
+  "motif": "Balise à quatre repères ouverts",
+  "number": "08",
+  "motifApplication": "Proposition visuelle : emblème vectoriel en badge UI ; décalcomanie sur carrosserie non positionnée."
+}

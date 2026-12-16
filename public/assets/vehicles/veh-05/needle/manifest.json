@@ -1,0 +1,41 @@
+{
+  "id": "VEH-05-BODY-NEEDLE",
+  "bodyId": "needle",
+  "chassisId": "VEH-05",
+  "version": "0.1.0-candidate",
+  "status": "design-approved",
+  "selectableInRace": false,
+  "designApprovedByUser": true,
+  "source": "original generated four-motorcycle production sheet",
+  "sourceSha256": "9d2dc19a30df6314db34c3992de90d0fe5effa704cd212fc8ad7ee42809b994c",
+  "sourceColumn": 0,
+  "sourceCrop": [
+    205,
+    16,
+    340,
+    708
+  ],
+  "canvas1x": [
+    80,
+    112
+  ],
+  "canvas2x": [
+    160,
+    224
+  ],
+  "fittedSilhouette2x": [
+    37,
+    192
+  ],
+  "footprintReferenceU": [
+    2,
+    3
+  ],
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "forward": "north",
+  "warning": "Design approved on 2026-12-16; candidate asset pending integrated race validation.",
+  "selectableInWorkshop": true
+}

@@ -1,0 +1,43 @@
+{
+  "id": "VEH-02-BODY-BADGER",
+  "bodyId": "badger",
+  "chassisId": "VEH-02",
+  "version": "0.1.0-candidate",
+  "status": "design-approved",
+  "selectableInWorkshop": true,
+  "selectableInRace": false,
+  "designApprovedByUser": true,
+  "approvalDate": "2026-12-16",
+  "source": "original approved four standard truck concept sheet",
+  "sourceSha256": "750f542ebea341cf53d636caefcf4f6aa616da1849668088b5e986a9bee48b5c",
+  "sourceColumn": 1,
+  "sourceRotationDegrees": 0,
+  "sourceCrop": [
+    44,
+    14,
+    414,
+    867
+  ],
+  "canvas1x": [
+    128,
+    240
+  ],
+  "canvas2x": [
+    256,
+    480
+  ],
+  "fittedSilhouette2x": [
+    194,
+    448
+  ],
+  "footprintReferenceU": [
+    3.5,
+    7
+  ],
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "forward": "north",
+  "warning": "Heuristic paint mask; approved silhouette, race validation pending."
+}

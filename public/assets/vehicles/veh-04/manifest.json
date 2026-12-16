@@ -1,0 +1,44 @@
+{
+  "id": "VEH-04",
+  "name": "Sportive",
+  "status": "candidate",
+  "comparisonReference": "REF-STANDARD",
+  "exports": [
+    {
+      "pxPerU": 64,
+      "canvasPx": [
+        224,
+        416
+      ],
+      "alphaBoundsPx": [
+        28,
+        16,
+        198,
+        400
+      ],
+      "maskPixelCounts": [
+        15057,
+        6437,
+        2648
+      ]
+    },
+    {
+      "pxPerU": 32,
+      "canvasPx": [
+        112,
+        208
+      ],
+      "alphaBoundsPx": [
+        13,
+        8,
+        99,
+        200
+      ],
+      "maskPixelCounts": [
+        3902,
+        1621,
+        759
+      ]
+    }
+  ]
+}

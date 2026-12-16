@@ -1,0 +1,23 @@
+{
+  "id":"VEH-01-BODY-RAPTOR-FIREFLY",
+  "bodyId":"raptor",
+  "chassisId":"VEH-01",
+  "version":"0.1.0-candidate",
+  "status":"candidate",
+  "selectableInRace":false,
+  "source":"Firefly generation by Clément, 15 December 2026; cleaned kit in Library",
+  "sourceBodySha256":"d785500a4e0f00ca3aaf74488ced5169474f1d53acfb062be418093a55459fe6",
+  "sourceMaskSha256":"355bbb65e560b27b2e7fe1da4eee85de5d33b7397e8060e96fc87e416",
+  "sourceCrop":[147,10,1107,1226],
+  "footprintReferenceU":[3,6],
+  "canvas1x":[112,208],
+  "canvas2x":[224,416],
+  "fittedSilhouette2x":[192,243],
+  "pivot":[0.5,0.5],
+  "forward":"north",
+  "body":"body.png",
+  "mask":"mask.png",
+  "body2x":"body@2x.png",
+  "mask2x":"mask@2x.png",
+  "warning":"Original silhouette ratio 0.79 vs reference footprint 0.5; fitted without distortion; not approved for racing."
+}

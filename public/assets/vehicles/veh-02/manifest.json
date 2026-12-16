@@ -1,0 +1,44 @@
+{
+  "id": "VEH-02",
+  "name": "Camion standard",
+  "status": "candidate",
+  "comparisonReference": "PROPOSITION INTERMEDIAIRE REF-STANDARD / REF-HEAVY",
+  "exports": [
+    {
+      "pxPerU": 64,
+      "canvasPx": [
+        256,
+        480
+      ],
+      "alphaBoundsPx": [
+        30,
+        18,
+        229,
+        451
+      ],
+      "maskPixelCounts": [
+        22745,
+        5203,
+        2613
+      ]
+    },
+    {
+      "pxPerU": 32,
+      "canvasPx": [
+        128,
+        240
+      ],
+      "alphaBoundsPx": [
+        14,
+        10,
+        116,
+        226
+      ],
+      "maskPixelCounts": [
+        5915,
+        1325,
+        640
+      ]
+    }
+  ]
+}

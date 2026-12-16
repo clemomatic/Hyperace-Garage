@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "FCT-02-PALETTE",
+  "factionId": "FCT-02",
+  "status": "candidate",
+  "colorSpace": "sRGB",
+  "colors": {
+    "primary": "#F2EBD9",
+    "secondary": "#04B9BA",
+    "accent": "#113C4B"
+  },
+  "rgbMaskMapping": {
+    "R": "primary",
+    "G": "secondary",
+    "B": "accent"
+  },
+  "motif": "Aile double asymétrique",
+  "number": "02",
+  "motifApplication": "Proposition visuelle : emblème vectoriel en badge UI ; décalcomanie sur carrosserie non positionnée."
+}

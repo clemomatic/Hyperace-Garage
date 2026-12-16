@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "FCT-07-PALETTE",
+  "factionId": "FCT-07",
+  "status": "candidate",
+  "colorSpace": "sRGB",
+  "colors": {
+    "primary": "#006D71",
+    "secondary": "#C19755",
+    "accent": "#F3E9D1"
+  },
+  "rgbMaskMapping": {
+    "R": "primary",
+    "G": "secondary",
+    "B": "accent"
+  },
+  "motif": "Voile orbitale et sillage",
+  "number": "07",
+  "motifApplication": "Proposition visuelle : emblème vectoriel en badge UI ; décalcomanie sur carrosserie non positionnée."
+}

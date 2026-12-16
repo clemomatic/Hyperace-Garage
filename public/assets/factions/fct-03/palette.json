@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "FCT-03-PALETTE",
+  "factionId": "FCT-03",
+  "status": "candidate",
+  "colorSpace": "sRGB",
+  "colors": {
+    "primary": "#7EA932",
+    "secondary": "#F1EAD3",
+    "accent": "#637883"
+  },
+  "rgbMaskMapping": {
+    "R": "primary",
+    "G": "secondary",
+    "B": "accent"
+  },
+  "motif": "Double spirale technique",
+  "number": "03",
+  "motifApplication": "Proposition visuelle : emblème vectoriel en badge UI ; décalcomanie sur carrosserie non positionnée."
+}

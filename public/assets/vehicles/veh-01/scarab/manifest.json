@@ -1,0 +1,40 @@
+{
+  "id": "VEH-01-BODY-SCARAB",
+  "bodyId": "scarab",
+  "chassisId": "VEH-01",
+  "version": "0.1.0-candidate",
+  "status": "candidate",
+  "selectableInRace": false,
+  "designApprovedByUser": "2026-12-16",
+  "source": "original generated production sheet from approved concept art",
+  "sourceSha256": "615360761daebc0369b4c3bfe1d6ad7b08fa63a14889814eebea129b18d9135c",
+  "sourceColumn": 0,
+  "sourceCrop": [
+    54,
+    45,
+    444,
+    979
+  ],
+  "canvas1x": [
+    112,
+    208
+  ],
+  "canvas2x": [
+    224,
+    416
+  ],
+  "fittedSilhouette2x": [
+    160,
+    384
+  ],
+  "footprintReferenceU": [
+    3,
+    6
+  ],
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "forward": "north",
+  "warning": "Paint segmentation heuristic; inspect masks and silhouette before race approval."
+}

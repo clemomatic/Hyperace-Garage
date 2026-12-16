@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "VEH-02-ANCHOR",
+  "status": "draft",
+  "coordinateSystem": "x right, y down, north -y, clockwise rotation",
+  "pivotLocalU": [
+    0,
+    0
+  ],
+  "pivotNormalized": [
+    0.5,
+    0.5
+  ],
+  "anchorsLocalU": {
+    "front": [
+      0,
+      -3.5
+    ],
+    "rear": [
+      0,
+      3.5
+    ],
+    "left": [
+      -1.75,
+      0
+    ],
+    "right": [
+      1.75,
+      0
+    ],
+    "center": [
+      0,
+      0
+    ]
+  },
+  "usage": "geometric anchors, not certified equipment sockets"
+}

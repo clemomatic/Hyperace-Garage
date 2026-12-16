@@ -1,0 +1,42 @@
+{
+  "id": "VEH-04-BODY-PULSE",
+  "bodyId": "pulse",
+  "chassisId": "VEH-04",
+  "version": "0.1.0-candidate",
+  "status": "design-approved",
+  "selectableInWorkshop": true,
+  "selectableInRace": false,
+  "designApprovedByUser": true,
+  "approvalDate": "2026-12-16",
+  "source": "original approved four sports car concept sheet",
+  "sourceSha256": "a69dc8dd95964dfdc7e137d49f8a4b98a02803b4338b65fb557f3053cb6794f4",
+  "sourceColumn": 3,
+  "sourceCrop": [
+    30,
+    44,
+    413,
+    840
+  ],
+  "canvas1x": [
+    112,
+    208
+  ],
+  "canvas2x": [
+    224,
+    416
+  ],
+  "fittedSilhouette2x": [
+    185,
+    384
+  ],
+  "footprintReferenceU": [
+    3,
+    6
+  ],
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "forward": "north",
+  "warning": "Heuristic paint mask; approved silhouette, race validation pending."
+}

@@ -1,0 +1,43 @@
+{
+  "id": "VEH-08-BODY-TITAN-HAULER",
+  "bodyId": "titan-hauler",
+  "chassisId": "VEH-08",
+  "version": "0.1.0-candidate",
+  "status": "design-approved",
+  "selectableInWorkshop": true,
+  "selectableInRace": false,
+  "designApprovedByUser": true,
+  "approvalDate": "2026-12-16",
+  "source": "original approved four heavy truck concept sheet",
+  "sourceSha256": "19f2c18c56d3aa7305bfb5f89e99a69d4730b85d080ee32a2c509434fbc12496",
+  "sourceColumn": 0,
+  "sourceRotationDegrees": 0,
+  "sourceCrop": [
+    43,
+    7,
+    441,
+    876
+  ],
+  "canvas1x": [
+    144,
+    272
+  ],
+  "canvas2x": [
+    288,
+    544
+  ],
+  "fittedSilhouette2x": [
+    234,
+    512
+  ],
+  "footprintReferenceU": [
+    4,
+    8
+  ],
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "forward": "north",
+  "warning": "Heuristic paint mask; approved silhouette, race validation pending."
+}

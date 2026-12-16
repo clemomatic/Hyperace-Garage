@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "FCT-01-PALETTE",
+  "factionId": "FCT-01",
+  "status": "candidate",
+  "colorSpace": "sRGB",
+  "colors": {
+    "primary": "#183C75",
+    "secondary": "#F4F7F9",
+    "accent": "#E0AF45"
+  },
+  "rgbMaskMapping": {
+    "R": "primary",
+    "G": "secondary",
+    "B": "accent"
+  },
+  "motif": "Triple chevron de convergence",
+  "number": "01",
+  "motifApplication": "Proposition visuelle : emblème vectoriel en badge UI ; décalcomanie sur carrosserie non positionnée."
+}

@@ -1,0 +1,43 @@
+{
+  "id": "VEH-03-BODY-COURIER",
+  "bodyId": "courier",
+  "chassisId": "VEH-03",
+  "version": "0.1.0-candidate",
+  "status": "design-approved",
+  "selectableInWorkshop": true,
+  "selectableInRace": false,
+  "designApprovedByUser": true,
+  "approvalDate": "2026-12-16",
+  "source": "original approved four standard car concept sheet",
+  "sourceSha256": "3165a0f26ead76f3d201ac1f621473e8d15dc5c03e8d091976ca6dae9594df0b",
+  "sourceColumn": 1,
+  "sourceRotationDegrees": 0,
+  "sourceCrop": [
+    33,
+    56,
+    413,
+    826
+  ],
+  "canvas1x": [
+    112,
+    208
+  ],
+  "canvas2x": [
+    224,
+    416
+  ],
+  "fittedSilhouette2x": [
+    190,
+    384
+  ],
+  "footprintReferenceU": [
+    3,
+    6
+  ],
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "forward": "north",
+  "warning": "Heuristic paint mask; approved silhouette, race validation pending."
+}
