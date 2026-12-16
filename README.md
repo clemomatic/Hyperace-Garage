@@ -1,2 +1,2 @@
-# Hyperace-Garage
-Outil de création de véhicule pour Hyperace Overdrive 
+# Hyperace Garage
+Bibliothèque graphique originale.
