@@ -1,0 +1,579 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "EQP-001",
+      "kind": "equipment",
+      "name": "EQP-001",
+      "src": "/assets/equipment/EQP-001/sprite.png",
+      "mask": "/assets/equipment/EQP-001/mask-rgb.png"
+    },
+    {
+      "id": "EQP-002",
+      "kind": "equipment",
+      "name": "EQP-002",
+      "src": "/assets/equipment/EQP-002/sprite.png",
+      "mask": "/assets/equipment/EQP-002/mask-rgb.png"
+    },
+    {
+      "id": "EQP-003",
+      "kind": "equipment",
+      "name": "EQP-003",
+      "src": "/assets/equipment/EQP-003/sprite.png",
+      "mask": "/assets/equipment/EQP-003/mask-rgb.png"
+    },
+    {
+      "id": "EQP-004",
+      "kind": "equipment",
+      "name": "EQP-004",
+      "src": "/assets/equipment/EQP-004/sprite.png",
+      "mask": "/assets/equipment/EQP-004/mask-rgb.png"
+    },
+    {
+      "id": "EQP-005",
+      "kind": "equipment",
+      "name": "EQP-005",
+      "src": "/assets/equipment/EQP-005/sprite.png",
+      "mask": "/assets/equipment/EQP-005/mask-rgb.png"
+    },
+    {
+      "id": "EQP-006",
+      "kind": "equipment",
+      "name": "EQP-006",
+      "src": "/assets/equipment/EQP-006/sprite.png",
+      "mask": "/assets/equipment/EQP-006/mask-rgb.png"
+    },
+    {
+      "id": "EQP-007",
+      "kind": "equipment",
+      "name": "EQP-007",
+      "src": "/assets/equipment/EQP-007/sprite.png",
+      "mask": "/assets/equipment/EQP-007/mask-rgb.png"
+    },
+    {
+      "id": "EQP-008",
+      "kind": "equipment",
+      "name": "EQP-008",
+      "src": "/assets/equipment/EQP-008/sprite.png",
+      "mask": "/assets/equipment/EQP-008/mask-rgb.png"
+    },
+    {
+      "id": "EQP-009",
+      "kind": "equipment",
+      "name": "EQP-009",
+      "src": "/assets/equipment/EQP-009/sprite.png",
+      "mask": "/assets/equipment/EQP-009/mask-rgb.png"
+    },
+    {
+      "id": "EQP-010",
+      "kind": "equipment",
+      "name": "EQP-010",
+      "src": "/assets/equipment/EQP-010/sprite.png",
+      "mask": "/assets/equipment/EQP-010/mask-rgb.png"
+    },
+    {
+      "id": "EQP-011",
+      "kind": "equipment",
+      "name": "EQP-011",
+      "src": "/assets/equipment/EQP-011/sprite.png",
+      "mask": "/assets/equipment/EQP-011/mask-rgb.png"
+    },
+    {
+      "id": "EQP-012",
+      "kind": "equipment",
+      "name": "EQP-012",
+      "src": "/assets/equipment/EQP-012/sprite.png",
+      "mask": "/assets/equipment/EQP-012/mask-rgb.png"
+    },
+    {
+      "id": "EQP-013",
+      "kind": "equipment",
+      "name": "EQP-013",
+      "src": "/assets/equipment/EQP-013/sprite.png",
+      "mask": "/assets/equipment/EQP-013/mask-rgb.png"
+    },
+    {
+      "id": "EQP-014",
+      "kind": "equipment",
+      "name": "EQP-014",
+      "src": "/assets/equipment/EQP-014/sprite.png",
+      "mask": "/assets/equipment/EQP-014/mask-rgb.png"
+    },
+    {
+      "id": "EQP-015",
+      "kind": "equipment",
+      "name": "EQP-015",
+      "src": "/assets/equipment/EQP-015/sprite.png",
+      "mask": "/assets/equipment/EQP-015/mask-rgb.png"
+    },
+    {
+      "id": "EQP-016",
+      "kind": "equipment",
+      "name": "EQP-016",
+      "src": "/assets/equipment/EQP-016/sprite.png",
+      "mask": "/assets/equipment/EQP-016/mask-rgb.png"
+    },
+    {
+      "id": "EQP-017",
+      "kind": "equipment",
+      "name": "EQP-017",
+      "src": "/assets/equipment/EQP-017/sprite.png",
+      "mask": "/assets/equipment/EQP-017/mask-rgb.png"
+    },
+    {
+      "id": "EQP-018",
+      "kind": "equipment",
+      "name": "EQP-018",
+      "src": "/assets/equipment/EQP-018/sprite.png",
+      "mask": "/assets/equipment/EQP-018/mask-rgb.png"
+    },
+    {
+      "id": "EQP-019",
+      "kind": "equipment",
+      "name": "EQP-019",
+      "src": "/assets/equipment/EQP-019/sprite.png",
+      "mask": "/assets/equipment/EQP-019/mask-rgb.png"
+    },
+    {
+      "id": "EQP-020",
+      "kind": "equipment",
+      "name": "EQP-020",
+      "src": "/assets/equipment/EQP-020/sprite.png",
+      "mask": "/assets/equipment/EQP-020/mask-rgb.png"
+    },
+    {
+      "id": "EQP-021",
+      "kind": "equipment",
+      "name": "EQP-021",
+      "src": "/assets/equipment/EQP-021/sprite.png",
+      "mask": "/assets/equipment/EQP-021/mask-rgb.png"
+    },
+    {
+      "id": "EQP-022",
+      "kind": "equipment",
+      "name": "EQP-022",
+      "src": "/assets/equipment/EQP-022/sprite.png",
+      "mask": "/assets/equipment/EQP-022/mask-rgb.png"
+    },
+    {
+      "id": "EQP-023",
+      "kind": "equipment",
+      "name": "EQP-023",
+      "src": "/assets/equipment/EQP-023/sprite.png",
+      "mask": "/assets/equipment/EQP-023/mask-rgb.png"
+    },
+    {
+      "id": "EQP-024",
+      "kind": "equipment",
+      "name": "EQP-024",
+      "src": "/assets/equipment/EQP-024/sprite.png",
+      "mask": "/assets/equipment/EQP-024/mask-rgb.png"
+    },
+    {
+      "id": "EQP-025",
+      "kind": "equipment",
+      "name": "EQP-025",
+      "src": "/assets/equipment/EQP-025/sprite.png",
+      "mask": "/assets/equipment/EQP-025/mask-rgb.png"
+    },
+    {
+      "id": "EQP-026",
+      "kind": "equipment",
+      "name": "EQP-026",
+      "src": "/assets/equipment/EQP-026/sprite.png",
+      "mask": "/assets/equipment/EQP-026/mask-rgb.png"
+    },
+    {
+      "id": "EQP-027",
+      "kind": "equipment",
+      "name": "EQP-027",
+      "src": "/assets/equipment/EQP-027/sprite.png",
+      "mask": "/assets/equipment/EQP-027/mask-rgb.png"
+    },
+    {
+      "id": "EQP-028",
+      "kind": "equipment",
+      "name": "EQP-028",
+      "src": "/assets/equipment/EQP-028/sprite.png",
+      "mask": "/assets/equipment/EQP-028/mask-rgb.png"
+    },
+    {
+      "id": "EQP-029",
+      "kind": "equipment",
+      "name": "EQP-029",
+      "src": "/assets/equipment/EQP-029/sprite.png",
+      "mask": "/assets/equipment/EQP-029/mask-rgb.png"
+    },
+    {
+      "id": "EQP-030",
+      "kind": "equipment",
+      "name": "EQP-030",
+      "src": "/assets/equipment/EQP-030/sprite.png",
+      "mask": "/assets/equipment/EQP-030/mask-rgb.png"
+    },
+    {
+      "id": "EQP-031",
+      "kind": "equipment",
+      "name": "EQP-031",
+      "src": "/assets/equipment/EQP-031/sprite.png",
+      "mask": "/assets/equipment/EQP-031/mask-rgb.png"
+    },
+    {
+      "id": "EQP-032",
+      "kind": "equipment",
+      "name": "EQP-032",
+      "src": "/assets/equipment/EQP-032/sprite.png",
+      "mask": "/assets/equipment/EQP-032/mask-rgb.png"
+    },
+    {
+      "id": "EQP-033",
+      "kind": "equipment",
+      "name": "EQP-033",
+      "src": "/assets/equipment/EQP-033/sprite.png",
+      "mask": "/assets/equipment/EQP-033/mask-rgb.png"
+    },
+    {
+      "id": "EQP-034",
+      "kind": "equipment",
+      "name": "EQP-034",
+      "src": "/assets/equipment/EQP-034/sprite.png",
+      "mask": "/assets/equipment/EQP-034/mask-rgb.png"
+    },
+    {
+      "id": "EQP-035",
+      "kind": "equipment",
+      "name": "EQP-035",
+      "src": "/assets/equipment/EQP-035/sprite.png",
+      "mask": "/assets/equipment/EQP-035/mask-rgb.png"
+    },
+    {
+      "id": "EQP-036",
+      "kind": "equipment",
+      "name": "EQP-036",
+      "src": "/assets/equipment/EQP-036/sprite.png",
+      "mask": "/assets/equipment/EQP-036/mask-rgb.png"
+    },
+    {
+      "id": "fct-01",
+      "kind": "factions",
+      "name": "fct-01",
+      "src": "/assets/factions/fct-01/emblem-512.png",
+      "mask": null
+    },
+    {
+      "id": "fct-02",
+      "kind": "factions",
+      "name": "fct-02",
+      "src": "/assets/factions/fct-02/emblem-512.png",
+      "mask": null
+    },
+    {
+      "id": "fct-03",
+      "kind": "factions",
+      "name": "fct-03",
+      "src": "/assets/factions/fct-03/emblem-512.png",
+      "mask": null
+    },
+    {
+      "id": "fct-04",
+      "kind": "factions",
+      "name": "fct-04",
+      "src": "/assets/factions/fct-04/emblem-512.png",
+      "mask": null
+    },
+    {
+      "id": "fct-05",
+      "kind": "factions",
+      "name": "fct-05",
+      "src": "/assets/factions/fct-05/emblem-512.png",
+      "mask": null
+    },
+    {
+      "id": "fct-06",
+      "kind": "factions",
+      "name": "fct-06",
+      "src": "/assets/factions/fct-06/emblem-512.png",
+      "mask": null
+    },
+    {
+      "id": "fct-07",
+      "kind": "factions",
+      "name": "fct-07",
+      "src": "/assets/factions/fct-07/emblem-512.png",
+      "mask": null
+    },
+    {
+      "id": "fct-08",
+      "kind": "factions",
+      "name": "fct-08",
+      "src": "/assets/factions/fct-08/emblem-512.png",
+      "mask": null
+    },
+    {
+      "id": "fct-01-01",
+      "kind": "pilots",
+      "name": "fct-01-01",
+      "src": "/assets/pilots/fct-01-01.webp",
+      "mask": null
+    },
+    {
+      "id": "fct-02-01",
+      "kind": "pilots",
+      "name": "fct-02-01",
+      "src": "/assets/pilots/fct-02-01.webp",
+      "mask": null
+    },
+    {
+      "id": "fct-03-01",
+      "kind": "pilots",
+      "name": "fct-03-01",
+      "src": "/assets/pilots/fct-03-01.webp",
+      "mask": null
+    },
+    {
+      "id": "fct-04-01",
+      "kind": "pilots",
+      "name": "fct-04-01",
+      "src": "/assets/pilots/fct-04-01.webp",
+      "mask": null
+    },
+    {
+      "id": "fct-05-01",
+      "kind": "pilots",
+      "name": "fct-05-01",
+      "src": "/assets/pilots/fct-05-01.webp",
+      "mask": null
+    },
+    {
+      "id": "fct-06-01",
+      "kind": "pilots",
+      "name": "fct-06-01",
+      "src": "/assets/pilots/fct-06-01.webp",
+      "mask": null
+    },
+    {
+      "id": "fct-07-01",
+      "kind": "pilots",
+      "name": "fct-07-01",
+      "src": "/assets/pilots/fct-07-01.webp",
+      "mask": null
+    },
+    {
+      "id": "fct-08-01",
+      "kind": "pilots",
+      "name": "fct-08-01",
+      "src": "/assets/pilots/fct-08-01.webp",
+      "mask": null
+    },
+    {
+      "id": "veh-01",
+      "kind": "vehicles",
+      "name": "veh-01",
+      "src": "/assets/vehicles/veh-01/body@2x.png",
+      "mask": "/assets/vehicles/veh-01/mask@2x.png"
+    },
+    {
+      "id": "veh-01/mantis",
+      "kind": "vehicles",
+      "name": "mantis",
+      "src": "/assets/vehicles/veh-01/mantis/body@2x.png",
+      "mask": "/assets/vehicles/veh-01/mantis/mask@2x.png"
+    },
+    {
+      "id": "veh-01/nomad",
+      "kind": "vehicles",
+      "name": "nomad",
+      "src": "/assets/vehicles/veh-01/nomad/body@2x.png",
+      "mask": "/assets/vehicles/veh-01/nomad/mask@2x.png"
+    },
+    {
+      "id": "veh-01/raptor-firefly",
+      "kind": "vehicles",
+      "name": "raptor-firefly",
+      "src": "/assets/vehicles/veh-01/raptor-firefly/body@2x.png",
+      "mask": "/assets/vehicles/veh-01/raptor-firefly/mask@2x.png"
+    },
+    {
+      "id": "veh-01/scarab",
+      "kind": "vehicles",
+      "name": "scarab",
+      "src": "/assets/vehicles/veh-01/scarab/body@2x.png",
+      "mask": "/assets/vehicles/veh-01/scarab/mask@2x.png"
+    },
+    {
+      "id": "veh-02/atlas",
+      "kind": "vehicles",
+      "name": "atlas",
+      "src": "/assets/vehicles/veh-02/atlas/body@2x.png",
+      "mask": "/assets/vehicles/veh-02/atlas/mask@2x.png"
+    },
+    {
+      "id": "veh-02/badger",
+      "kind": "vehicles",
+      "name": "badger",
+      "src": "/assets/vehicles/veh-02/badger/body@2x.png",
+      "mask": "/assets/vehicles/veh-02/badger/mask@2x.png"
+    },
+    {
+      "id": "veh-02",
+      "kind": "vehicles",
+      "name": "veh-02",
+      "src": "/assets/vehicles/veh-02/body@2x.png",
+      "mask": "/assets/vehicles/veh-02/mask@2x.png"
+    },
+    {
+      "id": "veh-02/goliath",
+      "kind": "vehicles",
+      "name": "goliath",
+      "src": "/assets/vehicles/veh-02/goliath/body@2x.png",
+      "mask": "/assets/vehicles/veh-02/goliath/mask@2x.png"
+    },
+    {
+      "id": "veh-02/wayfarer",
+      "kind": "vehicles",
+      "name": "wayfarer",
+      "src": "/assets/vehicles/veh-02/wayfarer/body@2x.png",
+      "mask": "/assets/vehicles/veh-02/wayfarer/mask@2x.png"
+    },
+    {
+      "id": "veh-03",
+      "kind": "vehicles",
+      "name": "veh-03",
+      "src": "/assets/vehicles/veh-03/body@2x.png",
+      "mask": "/assets/vehicles/veh-03/mask@2x.png"
+    },
+    {
+      "id": "veh-03/courier",
+      "kind": "vehicles",
+      "name": "courier",
+      "src": "/assets/vehicles/veh-03/courier/body@2x.png",
+      "mask": "/assets/vehicles/veh-03/courier/mask@2x.png"
+    },
+    {
+      "id": "veh-03/forge",
+      "kind": "vehicles",
+      "name": "forge",
+      "src": "/assets/vehicles/veh-03/forge/body@2x.png",
+      "mask": "/assets/vehicles/veh-03/forge/mask@2x.png"
+    },
+    {
+      "id": "veh-03/nova",
+      "kind": "vehicles",
+      "name": "nova",
+      "src": "/assets/vehicles/veh-03/nova/body@2x.png",
+      "mask": "/assets/vehicles/veh-03/nova/mask@2x.png"
+    },
+    {
+      "id": "veh-03/strider",
+      "kind": "vehicles",
+      "name": "strider",
+      "src": "/assets/vehicles/veh-03/strider/body@2x.png",
+      "mask": "/assets/vehicles/veh-03/strider/mask@2x.png"
+    },
+    {
+      "id": "veh-04/apex",
+      "kind": "vehicles",
+      "name": "apex",
+      "src": "/assets/vehicles/veh-04/apex/body@2x.png",
+      "mask": "/assets/vehicles/veh-04/apex/mask@2x.png"
+    },
+    {
+      "id": "veh-04",
+      "kind": "vehicles",
+      "name": "veh-04",
+      "src": "/assets/vehicles/veh-04/body@2x.png",
+      "mask": "/assets/vehicles/veh-04/mask@2x.png"
+    },
+    {
+      "id": "veh-04/interceptor",
+      "kind": "vehicles",
+      "name": "interceptor",
+      "src": "/assets/vehicles/veh-04/interceptor/body@2x.png",
+      "mask": "/assets/vehicles/veh-04/interceptor/mask@2x.png"
+    },
+    {
+      "id": "veh-04/pulse",
+      "kind": "vehicles",
+      "name": "pulse",
+      "src": "/assets/vehicles/veh-04/pulse/body@2x.png",
+      "mask": "/assets/vehicles/veh-04/pulse/mask@2x.png"
+    },
+    {
+      "id": "veh-04/spectre",
+      "kind": "vehicles",
+      "name": "spectre",
+      "src": "/assets/vehicles/veh-04/spectre/body@2x.png",
+      "mask": "/assets/vehicles/veh-04/spectre/mask@2x.png"
+    },
+    {
+      "id": "veh-05",
+      "kind": "vehicles",
+      "name": "veh-05",
+      "src": "/assets/vehicles/veh-05/body@2x.png",
+      "mask": "/assets/vehicles/veh-05/mask@2x.png"
+    },
+    {
+      "id": "veh-05/hornet",
+      "kind": "vehicles",
+      "name": "hornet",
+      "src": "/assets/vehicles/veh-05/hornet/body@2x.png",
+      "mask": "/assets/vehicles/veh-05/hornet/mask@2x.png"
+    },
+    {
+      "id": "veh-05/needle",
+      "kind": "vehicles",
+      "name": "needle",
+      "src": "/assets/vehicles/veh-05/needle/body@2x.png",
+      "mask": "/assets/vehicles/veh-05/needle/mask@2x.png"
+    },
+    {
+      "id": "veh-05/phantom",
+      "kind": "vehicles",
+      "name": "phantom",
+      "src": "/assets/vehicles/veh-05/phantom/body@2x.png",
+      "mask": "/assets/vehicles/veh-05/phantom/mask@2x.png"
+    },
+    {
+      "id": "veh-05/vortex",
+      "kind": "vehicles",
+      "name": "vortex",
+      "src": "/assets/vehicles/veh-05/vortex/body@2x.png",
+      "mask": "/assets/vehicles/veh-05/vortex/mask@2x.png"
+    },
+    {
+      "id": "veh-08/behemoth",
+      "kind": "vehicles",
+      "name": "behemoth",
+      "src": "/assets/vehicles/veh-08/behemoth/body@2x.png",
+      "mask": "/assets/vehicles/veh-08/behemoth/mask@2x.png"
+    },
+    {
+      "id": "veh-08",
+      "kind": "vehicles",
+      "name": "veh-08",
+      "src": "/assets/vehicles/veh-08/body@2x.png",
+      "mask": "/assets/vehicles/veh-08/mask@2x.png"
+    },
+    {
+      "id": "veh-08/colossus",
+      "kind": "vehicles",
+      "name": "colossus",
+      "src": "/assets/vehicles/veh-08/colossus/body@2x.png",
+      "mask": "/assets/vehicles/veh-08/colossus/mask@2x.png"
+    },
+    {
+      "id": "veh-08/leviathan",
+      "kind": "vehicles",
+      "name": "leviathan",
+      "src": "/assets/vehicles/veh-08/leviathan/body@2x.png",
+      "mask": "/assets/vehicles/veh-08/leviathan/mask@2x.png"
+    },
+    {
+      "id": "veh-08/titan-hauler",
+      "kind": "vehicles",
+      "name": "titan-hauler",
+      "src": "/assets/vehicles/veh-08/titan-hauler/body@2x.png",
+      "mask": "/assets/vehicles/veh-08/titan-hauler/mask@2x.png"
+    }
+  ]
+}
