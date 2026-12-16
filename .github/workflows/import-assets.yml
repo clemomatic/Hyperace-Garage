@@ -1,0 +1,40 @@
+name: Import Hyperace assets
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: asset-import
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: clemomatic/Hyperace-Overdrive
+          ref: integration/v0.3
+          token: ${{ secrets.HYPERACE_SOURCE_TOKEN }}
+          path: source
+          persist-credentials: false
+      - name: Copy and verify approved asset folders
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p public/assets
+          for folder in vehicles equipment factions pilots; do
+            test -d "source/assets/$folder"
+            mkdir -p "public/assets/$folder"
+            cp -a "source/assets/$folder/." "public/assets/$folder/"
+            diff -qr "source/assets/$folder" "public/assets/$folder" | grep -v '^Only in public/' > /tmp/differences || true
+            test ! -s /tmp/differences
+          done
+          git add public/assets
+          git diff --cached --stat
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --cached --quiet; then
+            git commit -m "Sync original Hyperace graphical assets"
+            git push origin HEAD:main
+          fi
